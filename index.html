@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz da Boca Saudável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Player de áudio para a música de fundo -->
+    <!-- 'loop' faz a música se repetir. 'src' foi atualizado para 'musica.mp3'. -->
+    <audio id="backgroundMusic" src="musica.mp3" loop></audio>
+
+    <div class="quiz-container">
+        <h2 id="question">Pergunta aqui?</h2>
+        <div id="answer-buttons" class="btn-grid">
+            <!-- Botões de resposta serão gerados aqui pelo JavaScript -->
+        </div>
+        <button id="next-btn">Próxima</button>
+        <div id="score">Pontuação: 0</div>
+        
+        <!-- Botão para iniciar a música (necessário para navegadores) -->
+        <button id="playMusicBtn" class="btn-small">▶️ Tocar Música</button>
+    </div>
+
+    <!-- Link para o arquivo JavaScript que contém a lógica do quiz -->
+    <script src="script.js"></script>
+</body>
+</html>
